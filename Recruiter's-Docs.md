@@ -1,7 +1,7 @@
 # Main functionalities
 
-* Signup
-* Login
+* [Signup](https://github.com/LucaVas/recruiter/wiki/Signup)
+* [Login](https://github.com/LucaVas/recruiter/wiki/Login)
 * Password Reset
 
 * User profile view & update
