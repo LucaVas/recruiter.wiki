@@ -1,4 +1,4 @@
-
+## Schema
 | Field | Type | Description | Mandatory | Notes |
 | ----- | ---- | ----------- | --------- | ----------- |
 | username | string | Username of user | Yes | Can contain letters, numbers, underscore, hyphens and dots. |
@@ -9,3 +9,24 @@
 | country | string | Country of user | Yes | |
 | roleName | string | Role of user | Yes | Can be only "Recruiter" or "Admin" |
 | comments | string | Comments of user for administrators | No |
+
+## Request example
+```
+{
+  "username": "tester",
+  "email": "tester@mail.com",
+  "password": "PassWord007!",
+  "mobile": "1234567890",
+  "city": "The City",
+  "country": "The Country",
+  "roleName": "ROLE_RECRUITER",
+  "comments": "Comments here"
+}
+```
+
+## Response example
+```
+{
+  "id": 1
+}
+```
